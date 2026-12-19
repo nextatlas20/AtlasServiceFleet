@@ -1,0 +1,27 @@
+{
+  "service": "audit-stream",
+  "team": "compliance",
+  "version": "1.6.3",
+  "runtime": "rust1.83",
+  "exposes_pii": true,
+  "data_residency": "eu",
+  "on_call_rotation": 2,
+  "dependencies": [
+    {
+      "name": "atlas-event-bus",
+      "vendor": "atlas-platform"
+    },
+    {
+      "name": "atlas-archive",
+      "vendor": "atlas-platform"
+    },
+    {
+      "name": "atlas-keyring",
+      "vendor": "atlas-platform"
+    },
+    {
+      "name": "Brightline Cloud WORM",
+      "vendor": "Brightline Cloud"
+    }
+  ]
+}
