@@ -1,0 +1,23 @@
+{
+  "service": "route-planner",
+  "team": "logistics",
+  "version": "2.3.0",
+  "runtime": "go1.23",
+  "exposes_pii": false,
+  "data_residency": "eu",
+  "on_call_rotation": 4,
+  "dependencies": [
+    {
+      "name": "atlas-geocoder",
+      "vendor": "atlas-platform"
+    },
+    {
+      "name": "atlas-tile-cache",
+      "vendor": "atlas-platform"
+    },
+    {
+      "name": "VectorForge Routing",
+      "vendor": "VectorForge"
+    }
+  ]
+}
