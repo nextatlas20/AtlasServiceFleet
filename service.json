@@ -1,0 +1,23 @@
+{
+  "service": "identity-gateway",
+  "team": "platform-identity",
+  "version": "7.1.4",
+  "runtime": "java21",
+  "exposes_pii": true,
+  "data_residency": "us",
+  "on_call_rotation": 8,
+  "dependencies": [
+    {
+      "name": "atlas-session-store",
+      "vendor": "atlas-platform"
+    },
+    {
+      "name": "Kettle Labs Auth",
+      "vendor": "Kettle Labs"
+    },
+    {
+      "name": "Brightline Cloud KMS",
+      "vendor": "Brightline Cloud"
+    }
+  ]
+}
