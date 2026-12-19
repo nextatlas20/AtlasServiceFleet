@@ -1,0 +1,23 @@
+{
+  "service": "fleet-console",
+  "team": "developer-experience",
+  "version": "0.9.5",
+  "runtime": "nodejs22",
+  "exposes_pii": false,
+  "data_residency": "us",
+  "on_call_rotation": 2,
+  "dependencies": [
+    {
+      "name": "atlas-service-catalog",
+      "vendor": "atlas-platform"
+    },
+    {
+      "name": "atlas-config-service",
+      "vendor": "atlas-platform"
+    },
+    {
+      "name": "atlas-auth-proxy",
+      "vendor": "atlas-platform"
+    }
+  ]
+}
