@@ -1,0 +1,31 @@
+{
+  "service": "ledger-api",
+  "team": "core-payments",
+  "version": "4.8.2",
+  "runtime": "python3.12",
+  "exposes_pii": true,
+  "data_residency": "eu",
+  "on_call_rotation": 6,
+  "dependencies": [
+    {
+      "name": "postgres-ledger",
+      "vendor": "atlas-platform"
+    },
+    {
+      "name": "Nimbus Ledger Insights",
+      "vendor": "Nimbus Analytics"
+    },
+    {
+      "name": "sable-vault",
+      "vendor": "Sable Systems"
+    },
+    {
+      "name": "northwind-recon",
+      "vendor": "Northwind Data"
+    },
+    {
+      "name": "quarry-sql",
+      "vendor": "Quarry IO"
+    }
+  ]
+}
