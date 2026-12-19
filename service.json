@@ -1,0 +1,31 @@
+{
+  "service": "notify-hub",
+  "team": "messaging",
+  "version": "3.9.1",
+  "runtime": "nodejs22",
+  "exposes_pii": false,
+  "data_residency": "global",
+  "on_call_rotation": 5,
+  "dependencies": [
+    {
+      "name": "atlas-template-store",
+      "vendor": "atlas-platform"
+    },
+    {
+      "name": "Helio Cache",
+      "vendor": "Helio Cache"
+    },
+    {
+      "name": "Northwind Mail Relay",
+      "vendor": "Northwind Data"
+    },
+    {
+      "name": "Sable Push",
+      "vendor": "Sable Systems"
+    },
+    {
+      "name": "Quarry Queue",
+      "vendor": "Quarry IO"
+    }
+  ]
+}
