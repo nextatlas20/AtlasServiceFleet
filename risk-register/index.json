@@ -1,0 +1,60 @@
+{
+  "review_id": "2026-11",
+  "service_count": 7,
+  "services": [
+    {
+      "service": "audit-stream",
+      "risk_score": 9,
+      "risk_band": "medium",
+      "review_status": "remediation-required"
+    },
+    {
+      "service": "fleet-console",
+      "risk_score": 0,
+      "risk_band": "low",
+      "review_status": "approved"
+    },
+    {
+      "service": "identity-gateway",
+      "risk_score": 10,
+      "risk_band": "medium",
+      "review_status": "blocked"
+    },
+    {
+      "service": "ledger-api",
+      "risk_score": 18,
+      "risk_band": "high",
+      "review_status": "blocked"
+    },
+    {
+      "service": "notify-hub",
+      "risk_score": 12,
+      "risk_band": "high",
+      "review_status": "blocked"
+    },
+    {
+      "service": "quote-engine",
+      "risk_score": 6,
+      "risk_band": "medium",
+      "review_status": "remediation-required"
+    },
+    {
+      "service": "route-planner",
+      "risk_score": 5,
+      "risk_band": "low",
+      "review_status": "approved"
+    }
+  ],
+  "totals": {
+    "band_counts": {
+      "low": 2,
+      "medium": 3,
+      "high": 2
+    },
+    "status_counts": {
+      "approved": 2,
+      "remediation-required": 2,
+      "blocked": 3
+    }
+  }
+}
